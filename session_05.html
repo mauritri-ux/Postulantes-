@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#713943"/>
+<meta name="description" content="Sesión 05 · La Guirnalda de Joyas. Formación de Postulantes del Camino Ngagpa de Sangha Activa."/>
+<title>Sesión 05 · Postulantes</title>
+<style>
+:root{
+  --ink:#392d29;--wine:#713943;--wine-dark:#5a2c35;--wine-soft:#f4e9e6;
+  --gold:#ab854b;--gold-soft:#f3d9ae;--paper:#fbf7ef;--card:#fffdf8;--line:#e6d9c6;--muted:#796c60;
+  --radius:16px;--shadow:0 1px 2px rgba(57,45,41,.06),0 8px 24px rgba(57,45,41,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;font-weight:600}
+h2{font-size:clamp(26px,4vw,34px);color:var(--wine);margin:0 0 14px}
+h3{color:var(--wine);margin:0 0 6px;font-size:21px}
+p{margin:0 0 14px}
+a{color:var(--wine)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.muted,small{color:var(--muted)}
+
+/* ---------- Capçalera ---------- */
+header.hero{background:radial-gradient(120% 90% at 50% 0%,#83444f 0%,var(--wine) 55%,var(--wine-dark) 100%);color:#fff4e5;padding:36px 24px 60px;text-align:center}
+.sakya-logo{display:block;width:140px;max-width:40vw;height:auto;margin:0 auto 22px}
+.institution{font-family:Georgia,serif;font-size:clamp(19px,2.8vw,27px);max-width:760px;margin:0 auto 22px;color:#fff4e5;opacity:.95}
+.hero small{color:var(--gold-soft);letter-spacing:4px;font-size:13px;font-weight:600}
+.hero h1{font-size:clamp(38px,7vw,70px);margin:12px 0 10px}
+.hero p{font-size:clamp(17px,2.2vw,20px);margin:0;opacity:.92;font-style:italic}
+
+/* ---------- Navegació amb botons ---------- */
+.nav-wrap{position:sticky;top:0;z-index:50;background:rgba(251,247,239,.92);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+nav.menu{max-width:1040px;margin:auto;padding:12px 20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+nav.menu a{display:inline-flex;align-items:center;gap:7px;background:var(--wine);color:#fff;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.2px;padding:9px 18px;border-radius:999px;border:2px solid var(--wine);box-shadow:0 2px 6px rgba(113,57,67,.22);transition:background .2s,color .2s,transform .15s,box-shadow .2s;white-space:nowrap}
+nav.menu a:hover{background:var(--wine-dark);border-color:var(--wine-dark);transform:translateY(-1px);box-shadow:0 5px 12px rgba(113,57,67,.3)}
+nav.menu a.active{background:#fff;color:var(--wine);box-shadow:none}
+nav.menu a .ico{font-size:15px;line-height:1}
+@media (max-width:720px){
+  nav.menu{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:10px 16px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  nav.menu::-webkit-scrollbar{display:none}
+  nav.menu a{font-size:14px;padding:8px 15px}
+}
+
+/* ---------- Estructura ---------- */
+main{max-width:1040px;margin:auto;padding:8px 24px 40px}
+section{margin:56px 0;scroll-margin-top:84px}
+.eyebrow{display:block;letter-spacing:3px;font-size:12.5px;font-weight:700;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.panel ul{margin:8px 0 0;padding-left:22px}
+.panel li{margin:4px 0}
+.intro{font-size:18.5px;max-width:760px}
+
+.steps{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.steps span{background:#eee3d2;border-radius:30px;padding:7px 18px;font-weight:600;font-size:15px}
+.steps b{color:var(--wine)}
+
+/* Botons */
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--wine);color:#fff;border:0;border-radius:10px;padding:11px 20px;text-decoration:none;font:inherit;font-weight:600;font-size:16px;cursor:pointer;transition:background .2s,transform .15s}
+.btn:hover{background:var(--wine-dark);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--wine);border:2px solid var(--wine);padding:9px 18px}
+.btn.ghost:hover{background:var(--wine-soft)}
+.btn.light{background:#fff4e5;color:var(--wine)}
+.btn.light:hover{background:#fff}
+
+/* Pla del mes */
+.month-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.week{display:flex;flex-direction:column;text-decoration:none;color:inherit;border-top:4px solid var(--gold);transition:transform .2s,box-shadow .2s}
+.week:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(57,45,41,.12)}
+.week small{letter-spacing:2px;color:var(--wine);font-weight:700;font-size:13px}
+.week h3{margin:8px 0}
+.week p{flex:1;font-size:16px}
+.week .go{font-weight:600;color:var(--wine);font-size:15px}
+
+/* Materials: vídeos */
+.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.video-card{padding:0;overflow:hidden}
+.video-card .meta{padding:16px 20px 20px}
+.video-card .meta p{margin:0;font-size:15.5px}
+.yt{position:relative;aspect-ratio:16/9;background:#1d1517;cursor:pointer;overflow:hidden}
+.yt img{color:transparent;width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s,filter .3s;filter:brightness(.85)}
+.yt:hover img{transform:scale(1.03);filter:brightness(.7)}
+.yt .play{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;border:0;background:rgba(113,57,67,.92);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 22px rgba(0,0,0,.35);transition:transform .2s,background .2s}
+.yt:hover .play{transform:scale(1.08);background:var(--wine)}
+.yt .play svg{width:30px;height:30px;margin-left:5px}
+.yt .tag{position:absolute;left:12px;top:12px;background:rgba(0,0,0,.6);color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.5px;padding:3px 10px;border-radius:999px}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.alt-link{font-size:14px;color:var(--muted)}
+.alt-link a{color:var(--muted)}
+
+/* Materials: lectura */
+.reading{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:20px}
+.reading .doc-ico{flex:none;width:64px;height:80px;border-radius:8px;background:var(--wine-soft);border:1px solid #e3cbc6;display:grid;place-items:center;color:var(--wine);font-weight:800;font-size:15px;letter-spacing:1px}
+.reading .txt{flex:1;min-width:220px}
+.reading .txt p{margin:0}
+.source-note{font-size:15px;margin-top:16px}
+
+/* Estudi */
+.study-steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.study-steps li{counter-increment:s;position:relative;padding-left:52px;min-height:38px}
+.study-steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-weight:700;font-family:Georgia,serif}
+
+/* Qüestionari (CTA) */
+.cta{background:linear-gradient(135deg,var(--wine) 0%,var(--wine-dark) 100%);color:#fff4e5;border-radius:20px;padding:34px 32px;display:flex;gap:28px;align-items:center;flex-wrap:wrap;box-shadow:0 12px 32px rgba(113,57,67,.28)}
+.cta h2{color:#fff}
+.cta .eyebrow{color:var(--gold-soft)}
+.cta .body{flex:1;min-width:260px}
+.cta p{opacity:.92;margin-bottom:0}
+.cta ul{margin:12px 0 0;padding-left:20px;opacity:.92;font-size:16px}
+.cta .btn{font-size:17px;padding:14px 26px}
+
+/* Dubtes */
+textarea{width:100%;min-height:130px;border:1px solid #cbbba8;border-radius:10px;padding:14px;font:inherit;background:#fff;color:var(--ink);resize:vertical}
+textarea:focus{border-color:var(--wine);outline:none;box-shadow:0 0 0 3px rgba(113,57,67,.15)}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.saved{font-size:14px;color:var(--muted)}
+
+/* Peu i tornar amunt */
+footer{border-top:1px solid #d5c6b0;padding:28px 24px;text-align:center;color:var(--muted);font-size:15px}
+.to-top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;background:var(--wine);color:#fff;border:0;font-size:20px;cursor:pointer;box-shadow:0 6px 16px rgba(113,57,67,.35);opacity:0;pointer-events:none;transition:opacity .3s;display:grid;place-items:center;text-decoration:none}
+.to-top.show{opacity:1;pointer-events:auto}
+
+@media print{
+  .nav-wrap,.to-top,.yt .play,.btn{display:none!important}
+  header.hero{background:#fff;color:var(--ink);padding:10px}
+  .hero small,.institution{color:var(--ink)}
+  .cta{background:#fff;color:var(--ink);box-shadow:none;border:1px solid var(--line)}
+  .cta h2{color:var(--wine)}
+  .panel{box-shadow:none}
+}
+
+/* Selector d'idioma */
+header.hero{position:relative}
+.lang-switch{position:absolute;top:16px;right:16px;display:flex;gap:2px;padding:3px;background:rgba(255,244,229,.12);border:1px solid rgba(255,244,229,.35);border-radius:999px}
+.lang-switch button{background:transparent;color:#fff4e5;border:0;border-radius:999px;padding:5px 12px;font:600 13px/1 system-ui,sans-serif;letter-spacing:1px;cursor:pointer;transition:background .2s,color .2s}
+.lang-switch button:hover{background:rgba(255,244,229,.18)}
+.lang-switch button.on{background:#fff4e5;color:var(--wine)}
+.steps i{font-style:normal}
+@media print{.lang-switch{display:none}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="lang-switch" role="group" aria-label="Idioma / Language">
+    <button type="button" data-lang="es" title="Español">ES</button>
+    <button type="button" data-lang="ca" title="Català">CA</button>
+    <button type="button" data-lang="en" title="English">EN</button>
+  </div>
+  <img alt="Sakya Thegchog Düde" class="sakya-logo" src="sakya-logo.png"/>
+  <div class="institution" data-i18n="institution">Postulantes del Camino Ngagpa de Sangha Activa</div>
+  <small data-i18n="session">SESIÓN DE TRABAJO 05</small>
+  <h1 data-i18n="title">La Guirnalda de Joyas</h1>
+  <p data-i18n="subtitle">El refugio, la conducta ética y el camino hacia la realización</p>
+</header>
+
+<div class="nav-wrap">
+  <nav class="menu" data-i18n-aria="navLabel" aria-label="Secciones de la sesión">
+    <a href="index.html" id="indexLink" data-i18n="navIndex">Índice</a>
+    <a href="#inicio"><span class="ico" aria-hidden="true">✦</span><span data-i18n="nav1">Inicio</span></a>
+    <a href="#plan"><span class="ico" aria-hidden="true">🗓</span><span data-i18n="nav2">Plan del mes</span></a>
+    <a href="#material"><span class="ico" aria-hidden="true">▶</span><span data-i18n="nav3">Materiales</span></a>
+    <a href="#estudio"><span class="ico" aria-hidden="true">📖</span><span data-i18n="nav4">Estudio</span></a>
+    <a href="#preguntas"><span class="ico" aria-hidden="true">✎</span><span data-i18n="nav5">Cuestionario</span></a>
+    <a href="#dudas"><span class="ico" aria-hidden="true">?</span><span data-i18n="nav6">Dudas</span></a>
+  </nav>
+</div>
+
+<main>
+
+  <section id="inicio">
+    <span class="eyebrow" data-i18n="introEyebrow">Introducción</span>
+    <h2 data-i18n="introTitle">Del refugio a la realización</h2>
+    <p class="intro" data-i18n="introText">La quinta lectura de Chögyal Phagpa presenta las cualidades de una enseñanza auténtica y el refugio en las Tres Joyas. Su comentario desarrolla la disciplina ética, el estudio razonado y la meditación en el camino hacia la liberación.</p>
+    <div class="panel">
+      <h3 data-i18n="objTitle">Objetivos de aprendizaje</h3>
+      <ul>
+        <li data-i18n="obj1">Distinguir las dos cogniciones válidas y la fe basada en la confianza.</li>
+        <li data-i18n="obj2">Comprender el refugio en el Buda, el Dharma y la Sangha.</li>
+        <li data-i18n="obj3">Reconocer la disciplina ética como fundamento del camino y su cultivo gradual.</li>
+        <li data-i18n="obj4">Relacionar el estudio, el análisis y la meditación con la realización.</li>
+      </ul>
+    </div>
+    <div class="steps">
+      <span><b>01</b> · <i data-i18n="step1">Escuchar</i></span><span><b>02</b> · <i data-i18n="step2">Leer</i></span><span><b>03</b> · <i data-i18n="step3">Reflexionar</i></span><span><b>04</b> · <i data-i18n="step4">Integrar</i></span>
+    </div>
+  </section>
+
+  <section id="plan">
+    <span class="eyebrow" data-i18n="planEyebrow">Cuatro semanas</span>
+    <h2 data-i18n="planTitle">Plan de trabajo del mes</h2>
+    <p data-i18n="planText">Distribuiremos el trabajo de esta sesión a lo largo de cuatro semanas, para profundizar progresivamente en las enseñanzas antes de la próxima sesión.</p>
+    <div class="month-grid">
+      <a class="panel week" href="#material">
+        <small><span data-i18n="week">SEMANA</span> 01</small><h3 data-i18n="w1Title">Escuchar</h3>
+        <p data-i18n="w1Text">Escuchar la enseñanza de Su Santidad el 42.º Sakya Trizin, con el apoyo de la traducción de Ponlob Dondrub.</p>
+        <span class="go" data-i18n="w1Go">Ver los vídeos →</span>
+      </a>
+      <a class="panel week" href="#lectura">
+        <small><span data-i18n="week">SEMANA</span> 02</small><h3 data-i18n="w2Title">Leer</h3>
+        <p data-i18n="w2Text">Leer detenidamente el texto y su comentario.</p>
+        <span class="go" data-i18n="w2Go">Ir a la lectura →</span>
+      </a>
+      <a class="panel week" href="#preguntas">
+        <small><span data-i18n="week">SEMANA</span> 03</small><h3 data-i18n="w3Title">Responder</h3>
+        <p data-i18n="w3Text">Completar el cuestionario de la sesión.</p>
+        <span class="go" data-i18n="w3Go">Ir al cuestionario →</span>
+      </a>
+      <a class="panel week" href="#dudas">
+        <small><span data-i18n="week">SEMANA</span> 04</small><h3 data-i18n="w4Title">Repasar</h3>
+        <p data-i18n="w4Text">Hacer un repaso general de los contenidos y preparar las dudas antes de la próxima sesión.</p>
+        <span class="go" data-i18n="w4Go">Anotar dudas →</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="material">
+    <span class="eyebrow" data-i18n="matEyebrow">Semana 01 · Escuchar</span>
+    <h2 data-i18n="matTitle">Materiales de estudio</h2>
+    <div class="video-grid">
+      <article class="panel video-card">
+        <div class="yt" data-id="_cL1TJQTWBg" data-i18n-title="v1Title" data-title="Enseñanza original · 42.º Sakya Trizin">
+          <span class="tag" data-i18n="v1Tag">Original</span>
+        </div>
+        <div class="meta">
+          <h3 data-i18n="v1H">Enseñanza original</h3>
+          <p data-i18n="v1Who">S. S. el 42.º Sakya Trizin</p>
+          <p class="alt-link"><a href="https://youtu.be/_cL1TJQTWBg" target="_blank" rel="noopener" data-i18n="openYT">Abrir en YouTube ↗</a></p>
+        </div>
+      </article>
+      <article class="panel video-card">
+        <div class="yt" data-id="n-KhX4WQG4g" data-i18n-title="v2Title" data-title="Enseñanza traducida · Ponlob Dondrub">
+          <span class="tag" data-i18n="v2Tag">Traducción al español</span>
+        </div>
+        <div class="meta">
+          <h3 data-i18n="v2H">Enseñanza traducida</h3>
+          <p>Ponlob Dondrub</p>
+          <p class="alt-link"><a href="https://www.youtube.com/watch?v=n-KhX4WQG4g" target="_blank" rel="noopener" data-i18n="openYT">Abrir en YouTube ↗</a></p>
+        </div>
+      </article>
+    </div>
+
+    <div class="panel reading" id="lectura">
+      <div class="doc-ico" aria-hidden="true">PDF</div>
+      <div class="txt">
+        <span class="eyebrow" data-i18n="readEyebrow">Semana 02 · Leer</span>
+        <h3 data-i18n="readTitle">Lectura 05</h3>
+        <p data-i18n="readText">Enseñanzas sobre la Garlanda de joyas · quinta sesión (PDF, pp. 1–11)</p>
+      </div>
+      <a class="btn" href="https://drive.google.com/file/d/1U77w1kGIs4gzmr6fg_3j07GOdIdmPzNA/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" data-i18n="openPDF">Abrir PDF ↗</a>
+    </div>
+    <p class="muted source-note" data-i18n="sourceNote">Texto raíz: Drögon Chögyal Phagpa. Comentario: S. S. Kyabgon Gongma Sakya Trichen Rinpoché. Los versos están incluidos en el comentario.</p>
+  </section>
+
+  <section id="estudio">
+    <span class="eyebrow" data-i18n="studyEyebrow">Cómo trabajar</span>
+    <h2 data-i18n="studyTitle">Orientación para el estudio</h2>
+    <div class="panel">
+      <ol class="study-steps">
+        <li data-i18n="s1">Escucha las enseñanzas con una motivación adecuada.</li>
+        <li data-i18n="s2">Lee los versos y el comentario: cogniciones válidas y refugio (pp. 1–3), conducta ética y preceptos (pp. 3–6), estudio y realización (pp. 6–9), antídotos y cinco senderos (pp. 9–11).</li>
+        <li data-i18n="s3">Responde al cuestionario de comprensión.</li>
+        <li data-i18n="s4">Elige una enseñanza de la lectura. Examina sus razones y observa durante la semana cómo orienta tu conducta. Al final, anota qué has comprendido y qué dudas deseas plantear a Ponlob Dondrub.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="preguntas">
+    <div class="cta">
+      <div class="body">
+        <span class="eyebrow" data-i18n="quizEyebrow">Semana 03 · Responder</span>
+        <h2 data-i18n="quizTitle">Cuestionario de comprensión</h2>
+        <p data-i18n="quizText">Diez preguntas basadas exclusivamente en la lectura, cada una con una única respuesta correcta. Puedes consultar el texto mientras respondes.</p>
+      </div>
+      <a class="btn light" id="quizLink" href="https://script.google.com/macros/s/AKfycbwCCfsiQVDVKldHSuuzcT5XBU8_UWaGdpq9jI6X_hwkV225Ijd_To8sYuo7hLSbltyd/exec?tema=05&amp;idioma=cas" target="_blank" rel="noopener" data-i18n="quizBtn">Abrir el cuestionario ↗</a>
+    </div>
+  </section>
+
+  <section id="dudas">
+    <span class="eyebrow" data-i18n="doubtEyebrow">Semana 04 · Repasar</span>
+    <h2 data-i18n="doubtTitle">Dudas para el maestro</h2>
+    <div class="panel">
+      <label for="duda" class="muted" style="display:block;margin-bottom:8px" data-i18n="doubtLabel">Anota aquí las dudas doctrinales o de práctica que quieras plantear en la próxima sesión.</label>
+      <textarea id="duda" data-i18n-ph="doubtPh" placeholder="Escribe tu duda…"></textarea>
+      <div class="row">
+        <button class="btn ghost" type="button" id="descargar" data-i18n="doubtBtn">Descargar mis dudas</button>
+        <span class="saved" id="estado" aria-live="polite" data-i18n="savedAuto">Se guardan automáticamente en este navegador.</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer data-i18n="footer">Formación de postulantes · Sangha Activa · Material de estudio</footer>
+<a href="#top" class="to-top" id="toTop" data-i18n-aria="toTop" aria-label="Volver arriba">↑</a>
+
+<script>
+// ================== CONFIGURACIÓN DE LA SESIÓN ==================
+var SESSION = '05';
+var QUIZ_BASE = 'https://script.google.com/macros/s/AKfycbwCCfsiQVDVKldHSuuzcT5XBU8_UWaGdpq9jI6X_hwkV225Ijd_To8sYuo7hLSbltyd/exec';
+// Código de idioma que recibe el formulario (Apps Script)
+var QUIZ_LANG = { es: 'cas', ca: 'cat', en: 'eng' };
+
+// ================== TEXTOS ==================
+var I18N = {
+  es: {
+    pageTitle: 'Sesión 05 · Postulantes',
+    institution: 'Postulantes del Camino Ngagpa de Sangha Activa',
+    session: 'SESIÓN DE TRABAJO 05',
+    title: 'La Guirnalda de Joyas',
+    subtitle: "El refugio, la conducta ética y el camino hacia la realización",
+    navIndex: 'Índice', navLabel: 'Secciones de la sesión',
+    nav1: 'Inicio', nav2: 'Plan del mes', nav3: 'Materiales', nav4: 'Estudio', nav5: 'Cuestionario', nav6: 'Dudas',
+    introEyebrow: 'Introducción',
+    introTitle: "Del refugio a la realización",
+    introText: "La quinta lectura de Chögyal Phagpa presenta las cualidades de una enseñanza auténtica y el refugio en las Tres Joyas. Su comentario desarrolla la disciplina ética, el estudio razonado y la meditación en el camino hacia la liberación.",
+    objTitle: 'Objetivos de aprendizaje',
+    obj1: "Distinguir las dos cogniciones válidas y la fe basada en la confianza.",
+    obj2: "Comprender el refugio en el Buda, el Dharma y la Sangha.",
+    obj3: "Reconocer la disciplina ética como fundamento del camino y su cultivo gradual.",
+    obj4: "Relacionar el estudio, el análisis y la meditación con la realización.",
+    step1: 'Escuchar', step2: 'Leer', step3: 'Reflexionar', step4: 'Integrar',
+    planEyebrow: 'Cuatro semanas',
+    planTitle: 'Plan de trabajo del mes',
+    planText: 'Distribuiremos el trabajo de esta sesión a lo largo de cuatro semanas, para profundizar progresivamente en las enseñanzas antes de la próxima sesión.',
+    week: 'SEMANA',
+    w1Title: 'Escuchar', w1Text: 'Escuchar la enseñanza de Su Santidad el 42.º Sakya Trizin, con el apoyo de la traducción de Ponlob Dondrub.', w1Go: 'Ver los vídeos →',
+    w2Title: 'Leer', w2Text: 'Leer detenidamente el texto y su comentario.', w2Go: 'Ir a la lectura →',
+    w3Title: 'Responder', w3Text: 'Completar el cuestionario de la sesión.', w3Go: 'Ir al cuestionario →',
+    w4Title: 'Repasar', w4Text: 'Hacer un repaso general de los contenidos y preparar las dudas antes de la próxima sesión.', w4Go: 'Anotar dudas →',
+    matEyebrow: 'Semana 01 · Escuchar',
+    matTitle: 'Materiales de estudio',
+    v1Title: 'Enseñanza original · 42.º Sakya Trizin', v1Tag: 'Original', v1H: 'Enseñanza original', v1Who: 'S. S. el 42.º Sakya Trizin',
+    v2Title: 'Enseñanza traducida · Ponlob Dondrub', v2Tag: 'Traducción al español', v2H: 'Enseñanza traducida',
+    openYT: 'Abrir en YouTube ↗', play: 'Reproducir',
+    readEyebrow: 'Semana 02 · Leer', readTitle: "Lectura 05", readText: "Enseñanzas sobre la Garlanda de joyas · quinta sesión (PDF, pp. 1–11)", openPDF: 'Abrir PDF ↗',
+    sourceNote: 'Texto raíz: Drögon Chögyal Phagpa. Comentario: S. S. Kyabgon Gongma Sakya Trichen Rinpoché. Los versos están incluidos en el comentario.',
+    studyEyebrow: 'Cómo trabajar', studyTitle: 'Orientación para el estudio',
+    s1: 'Escucha las enseñanzas con una motivación adecuada.',
+    s2: "Lee los versos y el comentario: cogniciones válidas y refugio (pp. 1–3), conducta ética y preceptos (pp. 3–6), estudio y realización (pp. 6–9), antídotos y cinco senderos (pp. 9–11).",
+    s3: 'Responde al cuestionario de comprensión.',
+    s4: "Elige una enseñanza de la lectura. Examina sus razones y observa durante la semana cómo orienta tu conducta. Al final, anota qué has comprendido y qué dudas deseas plantear a Ponlob Dondrub.",
+    quizEyebrow: 'Semana 03 · Responder', quizTitle: 'Cuestionario de comprensión',
+    quizText: "Diez preguntas basadas exclusivamente en la lectura, cada una con una única respuesta correcta. Puedes consultar el texto mientras respondes.",
+    quizBtn: 'Abrir el cuestionario ↗',
+    doubtEyebrow: 'Semana 04 · Repasar', doubtTitle: 'Dudas para el maestro',
+    doubtLabel: 'Anota aquí las dudas doctrinales o de práctica que quieras plantear en la próxima sesión.',
+    doubtPh: 'Escribe tu duda…', doubtBtn: 'Descargar mis dudas',
+    savedAuto: 'Se guardan automáticamente en este navegador.', savedOk: 'Guardado en este navegador ✓', savedErr: 'No se ha podido guardar; usa «Descargar».',
+    fileHead: 'Sesión 05 · La Guirnalda de Joyas\nDudas para el maestro', fileEmpty: '(sin dudas anotadas)', fileName: 'dudas_sesion_05.txt',
+    footer: 'Formación de postulantes · Sangha Activa · Material de estudio',
+    toTop: 'Volver arriba'
+  },
+  ca: {
+    pageTitle: 'Sessió 05 · Postulants',
+    institution: 'Postulants del Camí Ngagpa de Sangha Activa',
+    session: 'SESSIÓ DE TREBALL 05',
+    title: 'La Garlanda de Joies',
+    subtitle: "El refugi, la conducta ètica i el camí cap a la realització",
+    navIndex: 'Índex', navLabel: 'Seccions de la sessió',
+    nav1: 'Inici', nav2: 'Pla del mes', nav3: 'Materials', nav4: 'Estudi', nav5: 'Qüestionari', nav6: 'Dubtes',
+    introEyebrow: 'Introducció',
+    introTitle: "Del refugi a la realització",
+    introText: "La cinquena lectura de Chögyal Phagpa presenta les qualitats d’un ensenyament autèntic i el refugi en les Tres Joies. El comentari desenvolupa la disciplina ètica, l’estudi raonat i la meditació en el camí cap a l’alliberament.",
+    objTitle: "Objectius d'aprenentatge",
+    obj1: "Distingir les dues cognicions vàlides i la fe basada en la confiança.",
+    obj2: "Comprendre el refugi en el Buda, el Dharma i la Sangha.",
+    obj3: "Reconèixer la disciplina ètica com a fonament del camí i el seu cultiu gradual.",
+    obj4: "Relacionar l’estudi, l’anàlisi i la meditació amb la realització.",
+    step1: 'Escoltar', step2: 'Llegir', step3: 'Reflexionar', step4: 'Integrar',
+    planEyebrow: 'Quatre setmanes',
+    planTitle: 'Pla de treball del mes',
+    planText: 'Distribuirem el treball d’aquesta sessió al llarg de quatre setmanes, per aprofundir progressivament en els ensenyaments abans de la propera sessió.',
+    week: 'SETMANA',
+    w1Title: 'Escoltar', w1Text: 'Escoltar l’ensenyament de Sa Santedat el 42è Sakya Trizin, amb el suport de la traducció de Ponlob Dondrub.', w1Go: 'Veure els vídeos →',
+    w2Title: 'Llegir', w2Text: 'Llegir amb atenció el text i el seu comentari.', w2Go: 'Anar a la lectura →',
+    w3Title: 'Respondre', w3Text: 'Completar el qüestionari de la sessió.', w3Go: 'Anar al qüestionari →',
+    w4Title: 'Repassar', w4Text: 'Fer un repàs general dels continguts i preparar els dubtes abans de la propera sessió.', w4Go: 'Anotar dubtes →',
+    matEyebrow: 'Setmana 01 · Escoltar',
+    matTitle: 'Materials d’estudi',
+    v1Title: 'Ensenyament original · 42è Sakya Trizin', v1Tag: 'Original', v1H: 'Ensenyament original', v1Who: 'S. S. el 42è Sakya Trizin',
+    v2Title: 'Ensenyament traduït · Ponlob Dondrub', v2Tag: 'Traducció al castellà', v2H: 'Ensenyament traduït',
+    openYT: 'Obrir a YouTube ↗', play: 'Reproduir',
+    readEyebrow: 'Setmana 02 · Llegir', readTitle: "Lectura 05", readText: "Enseñanzas sobre la Garlanda de joyas · cinquena sessió (PDF, pp. 1–11, en castellà)", openPDF: 'Obrir el PDF ↗',
+    sourceNote: 'Text arrel: Drögon Chögyal Phagpa. Comentari: S. S. Kyabgon Gongma Sakya Trichen Rinpoche. Els versos estan inclosos en el comentari.',
+    studyEyebrow: 'Com treballar', studyTitle: 'Orientació per a l’estudi',
+    s1: 'Escolta els ensenyaments amb una motivació adequada.',
+    s2: "Llegeix els versos i el comentari: cognicions vàlides i refugi (pp. 1–3), conducta ètica i preceptes (pp. 3–6), estudi i realització (pp. 6–9), antídots i cinc camins (pp. 9–11).",
+    s3: 'Respon el qüestionari de comprensió.',
+    s4: "Tria un ensenyament de la lectura. Examina’n les raons i observa durant la setmana com orienta la teva conducta. Al final, anota què has comprès i quins dubtes vols plantejar a Ponlob Dondrub.",
+    quizEyebrow: 'Setmana 03 · Respondre', quizTitle: 'Qüestionari de comprensió',
+    quizText: "Deu preguntes basades exclusivament en la lectura, cadascuna amb una única resposta correcta. Pots consultar el text mentre respons.",
+    quizBtn: 'Obrir el qüestionari ↗',
+    doubtEyebrow: 'Setmana 04 · Repassar', doubtTitle: 'Dubtes per al mestre',
+    doubtLabel: 'Anota aquí els dubtes doctrinals o de pràctica que vulguis plantejar a la propera sessió.',
+    doubtPh: 'Escriu el teu dubte…', doubtBtn: 'Descarregar els meus dubtes',
+    savedAuto: 'Es desen automàticament en aquest navegador.', savedOk: 'Desat en aquest navegador ✓', savedErr: 'No s’ha pogut desar; fes servir «Descarregar».',
+    fileHead: 'Sessió 05 · La Garlanda de Joies\nDubtes per al mestre', fileEmpty: '(sense dubtes anotats)', fileName: 'dubtes_sessio_05.txt',
+    footer: 'Formació de postulants · Sangha Activa · Material d’estudi',
+    toTop: 'Tornar a dalt'
+  },
+  en: {
+    pageTitle: 'Session 05 · Postulants',
+    institution: 'Postulants of the Ngagpa Path of Sangha Activa',
+    session: 'STUDY SESSION 05',
+    title: 'A Garland of Jewels',
+    subtitle: "Refuge, ethical conduct and the path to realisation",
+    navIndex: 'Index', navLabel: 'Session sections',
+    nav1: 'Home', nav2: 'Monthly plan', nav3: 'Materials', nav4: 'Study', nav5: 'Quiz', nav6: 'Questions',
+    introEyebrow: 'Introduction',
+    introTitle: "From refuge to realisation",
+    introText: "The fifth reading of Chögyal Phagpa presents the qualities of authentic teaching and refuge in the Three Jewels. The commentary develops ethical discipline, reasoned study and meditation on the path to liberation.",
+    objTitle: 'Learning objectives',
+    obj1: "Distinguish the two valid cognitions and faith based on confidence.",
+    obj2: "Understand refuge in the Buddha, Dharma and Sangha.",
+    obj3: "Recognise ethical discipline as the foundation of the path and its gradual cultivation.",
+    obj4: "Relate study, analysis and meditation to realisation.",
+    step1: 'Listen', step2: 'Read', step3: 'Reflect', step4: 'Integrate',
+    planEyebrow: 'Four weeks',
+    planTitle: 'This month’s study plan',
+    planText: 'The work for this session is spread over four weeks, so we can gradually deepen our understanding of the teachings before the next session.',
+    week: 'WEEK',
+    w1Title: 'Listen', w1Text: 'Listen to the teaching by His Holiness the 42nd Sakya Trizin, supported by Ponlob Dondrub’s translation.', w1Go: 'Watch the videos →',
+    w2Title: 'Read', w2Text: 'Read the text and its commentary carefully.', w2Go: 'Go to the reading →',
+    w3Title: 'Answer', w3Text: 'Complete the session quiz.', w3Go: 'Go to the quiz →',
+    w4Title: 'Review', w4Text: 'Review the material and prepare your questions before the next session.', w4Go: 'Write down questions →',
+    matEyebrow: 'Week 01 · Listen',
+    matTitle: 'Study materials',
+    v1Title: 'Original teaching · 42nd Sakya Trizin', v1Tag: 'Original', v1H: 'Original teaching', v1Who: 'H. H. the 42nd Sakya Trizin',
+    v2Title: 'Translated teaching · Ponlob Dondrub', v2Tag: 'Spanish translation', v2H: 'Translated teaching',
+    openYT: 'Open on YouTube ↗', play: 'Play',
+    readEyebrow: 'Week 02 · Read', readTitle: "Reading 05", readText: "Enseñanzas sobre la Garlanda de joyas · fifth session (PDF, pp. 1–11, in Spanish)", openPDF: 'Open PDF ↗',
+    sourceNote: 'Root text: Drögon Chögyal Phagpa. Commentary: H. H. Kyabgon Gongma Sakya Trichen Rinpoche. The verses are included in the commentary.',
+    studyEyebrow: 'How to work', studyTitle: 'Study guidance',
+    s1: 'Listen to the teachings with the right motivation.',
+    s2: "Read the verses and commentary: valid cognition and refuge (pp. 1–3), ethical conduct and precepts (pp. 3–6), study and realisation (pp. 6–9), antidotes and the five paths (pp. 9–11).",
+    s3: 'Answer the comprehension quiz.',
+    s4: "Choose a teaching from the reading. Examine its reasons and observe throughout the week how it guides your conduct. Afterwards, note what you have understood and any questions for Ponlob Dondrub.",
+    quizEyebrow: 'Week 03 · Answer', quizTitle: 'Comprehension quiz',
+    quizText: "Ten questions based exclusively on the reading, each with a single correct answer. You can refer to the text while answering.",
+    quizBtn: 'Open the quiz ↗',
+    doubtEyebrow: 'Week 04 · Review', doubtTitle: 'Questions for the teacher',
+    doubtLabel: 'Write down any questions on doctrine or practice you would like to raise at the next session.',
+    doubtPh: 'Write your question…', doubtBtn: 'Download my questions',
+    savedAuto: 'Saved automatically in this browser.', savedOk: 'Saved in this browser ✓', savedErr: 'Could not save; please use “Download”.',
+    fileHead: 'Session 05 · A Garland of Jewels\nQuestions for the teacher', fileEmpty: '(no questions written)', fileName: 'questions_session_05.txt',
+    footer: 'Postulant training · Sangha Activa · Study material',
+    toTop: 'Back to top'
+  }
+};
+
+// ================== IDIOMA ==================
+var LANG_KEY = 'postulantes_lang', lang = 'es';
+function pickLang(){
+  var p = new URLSearchParams(location.search).get('lang');
+  if (p && I18N[p]) return p;
+  try { var s = localStorage.getItem(LANG_KEY); if (s && I18N[s]) return s; } catch(e) {}
+  var n = (navigator.language || 'es').slice(0,2).toLowerCase();
+  return I18N[n] ? n : 'es';
+}
+function setLang(l){
+  lang = l; var T = I18N[l];
+  document.documentElement.lang = l; document.getElementById('indexLink').href = 'index.html?lang=' + l;
+  document.title = T.pageTitle;
+  document.querySelectorAll('[data-i18n]').forEach(function(el){ var k = el.dataset.i18n; if (T[k] != null) el.textContent = T[k]; });
+  document.querySelectorAll('[data-i18n-ph]').forEach(function(el){ el.placeholder = T[el.dataset.i18nPh]; });
+  document.querySelectorAll('[data-i18n-aria]').forEach(function(el){ el.setAttribute('aria-label', T[el.dataset.i18nAria]); });
+  document.querySelectorAll('[data-i18n-title]').forEach(function(el){
+    el.dataset.title = T[el.dataset.i18nTitle];
+    var img = el.querySelector('img'); if (img) img.alt = el.dataset.title;
+    var b = el.querySelector('.play'); if (b) b.setAttribute('aria-label', T.play + ': ' + el.dataset.title);
+  });
+  document.getElementById('quizLink').href = QUIZ_BASE + '?tema=' + SESSION + '&idioma=' + QUIZ_LANG[l];
+  document.querySelectorAll('.lang-switch button').forEach(function(b){
+    var on = b.dataset.lang === l; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
+  });
+  try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  var u = new URL(location.href); u.searchParams.set('lang', l);
+  try { history.replaceState(null, '', u); } catch(e) {}
+}
+document.querySelectorAll('.lang-switch button').forEach(function(b){
+  b.addEventListener('click', function(){ setLang(b.dataset.lang); });
+});
+
+// ================== VÍDEOS: miniatura → reproductor ==================
+document.querySelectorAll('.yt').forEach(function(box){
+  var id = box.dataset.id;
+  var img = document.createElement('img');
+  img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'; img.loading = 'lazy';
+  var btn = document.createElement('button');
+  btn.className = 'play'; btn.type = 'button';
+  btn.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+  box.prepend(img); box.appendChild(btn);
+  box.addEventListener('click', function(){
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&hl=' + lang;
+    f.title = box.dataset.title;
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.allowFullscreen = true;
+    box.innerHTML = ''; box.appendChild(f); box.style.cursor = 'default';
+  }, {once:true});
+});
+
+setLang(pickLang());
+
+// ================== MENÚ: sección activa ==================
+var links = document.querySelectorAll('nav.menu a');
+var obs = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if (e.isIntersecting) links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
+  });
+}, {rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main section[id]').forEach(function(s){ obs.observe(s); });
+
+// ================== VOLVER ARRIBA ==================
+var toTop = document.getElementById('toTop');
+window.addEventListener('scroll', function(){ toTop.classList.toggle('show', window.scrollY > 600); }, {passive:true});
+
+// ================== DUDAS ==================
+var duda = document.getElementById('duda'), estado = document.getElementById('estado'), KEY = 'postulantes_s05_dudas';
+try { duda.value = localStorage.getItem(KEY) || ''; } catch(e) {}
+var t;
+duda.addEventListener('input', function(){
+  clearTimeout(t);
+  t = setTimeout(function(){
+    try { localStorage.setItem(KEY, duda.value); estado.textContent = I18N[lang].savedOk; }
+    catch(e) { estado.textContent = I18N[lang].savedErr; }
+  }, 500);
+});
+document.getElementById('descargar').addEventListener('click', function(){
+  var T = I18N[lang];
+  var txt = T.fileHead + '\n\n' + (duda.value || T.fileEmpty);
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([txt], {type:'text/plain;charset=utf-8'}));
+  a.download = T.fileName; a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
+});
+</script>
+</body>
+</html>
